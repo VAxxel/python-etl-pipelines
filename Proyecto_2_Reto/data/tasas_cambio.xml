@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<exchange_rates>
+    <rate>
+        <currency>USD</currency>
+        <to_usd>1.0</to_usd>
+    </rate>
+    <rate>
+        <currency>MXN</currency>
+        <to_usd>0.058</to_usd>
+    </rate>
+    <rate>
+        <currency>EUR</currency>
+        <to_usd>1.08</to_usd>
+    </rate>
+</exchange_rates>

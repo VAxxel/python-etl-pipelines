@@ -1,0 +1,14 @@
+2026-12-23 13:04:34,049 | INFO | Iniciando Pipeline ETL E-Commerce
+2026-12-23 13:04:34,059 | INFO | Extracción completa | tienda=7, online=5, catalogo=4
+2026-12-23 13:04:34,062 | INFO | Duplicados eliminados: 2
+2026-12-23 13:04:34,063 | INFO | Filas descartadas totales: 5
+2026-12-23 13:04:34,066 | INFO | Transformación completa | filas válidas=7
+2026-12-23 13:04:34,082 | INFO | Archivos generados en output/: ventas_limpias.csv, resumen_categorias.csv y ecommerce.db
+2026-12-23 13:04:34,082 | INFO | Pipeline ETL finalizado con éxito
+2026-12-23 13:09:03,000 | INFO | Iniciando Pipeline ETL E-Commerce
+2026-12-23 13:09:03,014 | INFO | Extracción completa | tienda=7, online=5, catalogo=4
+2026-12-23 13:09:03,017 | INFO | Duplicados eliminados: 2
+2026-12-23 13:09:03,018 | INFO | Filas descartadas totales: 5
+2026-12-23 13:09:03,022 | INFO | Transformación completa | filas válidas=7
+2026-12-23 13:09:03,030 | INFO | Archivos generados en output/: ventas_limpias.csv, resumen_categorias.csv y ecommerce.db
+2026-12-23 13:09:03,031 | INFO | Pipeline ETL finalizado con éxito

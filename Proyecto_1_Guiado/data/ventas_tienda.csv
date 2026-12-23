@@ -1,0 +1,8 @@
+order_id,date,customer_id,product_id,quantity,unit_price,currency,channel
+1001,2026-01-15,C001,P01,2,"$25.50",USD,tienda
+1002,15/01/2026,C002,P02,1,450.00,MXN,tienda
+1002,15/01/2026,C002,P02,1,450.00,MXN,tienda
+1003,2026-01-16,C003,P03,,120.00,USD,tienda
+1004,2026/01/17,C004,P01,3,"$25.50",USD,tienda
+1005,2026-01-18,C005,P04,1,N/A,EUR,tienda
+1006,2026-01-18,C001,P02,-2,450.00,MXN,tienda

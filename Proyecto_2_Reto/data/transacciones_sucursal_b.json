@@ -1,0 +1,38 @@
+[
+  {
+    "tx_id": "TX201",
+    "timestamp": "2026-02-01 13:00:00",
+    "account_id": "ACC-10",
+    "tx_type": "deposit",
+    "amount": 2500.0,
+    "currency": "MXN",
+    "status": "COMPLETED"
+  },
+  {
+    "tx_id": "TX202",
+    "timestamp": "2026-02-02 16:45:00",
+    "account_id": "ACC-11",
+    "tx_type": "withdrawal",
+    "amount": 120.0,
+    "currency": "USD",
+    "status": "FAILED"
+  },
+  {
+    "tx_id": "TX203",
+    "timestamp": "03/02/2026 09:05:00",
+    "account_id": "ACC-12",
+    "tx_type": "deposit",
+    "amount": 400.0,
+    "currency": "EUR",
+    "status": "COMPLETED"
+  },
+  {
+    "tx_id": "TX203",
+    "timestamp": "03/02/2026 09:05:00",
+    "account_id": "ACC-12",
+    "tx_type": "deposit",
+    "amount": 400.0,
+    "currency": "EUR",
+    "status": "COMPLETED"
+  }
+]

@@ -1,0 +1,8 @@
+order_id,date,customer_id,product_id,quantity,unit_price,currency,channel,unit_price_usd,product_name,category,unit_cost_usd,total_usd,profit_usd
+1001,2026-01-15,C001,P01,2,25.5,USD,tienda,25.5,Mouse Inalambrico,Accesorios,12.0,51.0,27.0
+1002,2026-01-15,C002,P02,1,450.0,MXN,tienda,26.1,Teclado Mecanico,Accesorios,14.0,26.1,12.1
+2001,2026-01-15,C010,P01,4,25.5,USD,online,25.5,Mouse Inalambrico,Accesorios,12.0,102.0,54.0
+2002,2026-01-16,C011,P03,1,110.0,EUR,online,118.8,Monitor 24 pulgadas,Monitores,85.0,118.8,33.8
+1004,2026-01-17,C004,P01,3,25.5,USD,tienda,25.5,Mouse Inalambrico,Accesorios,12.0,76.5,40.5
+2003,2026-01-17,C012,P04,2,800.0,MXN,online,46.4,Webcam HD,Video,25.0,92.8,42.8
+2004,2026-01-18,C013,P02,3,22.0,USD,online,22.0,Teclado Mecanico,Accesorios,14.0,66.0,24.0

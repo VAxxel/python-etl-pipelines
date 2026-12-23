@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+    <product>
+        <product_id>P01</product_id>
+        <name>Mouse Inalambrico</name>
+        <category>Accesorios</category>
+        <unit_cost_usd>12.00</unit_cost_usd>
+    </product>
+    <product>
+        <product_id>P02</product_id>
+        <name>Teclado Mecanico</name>
+        <category>Accesorios</category>
+        <unit_cost_usd>14.00</unit_cost_usd>
+    </product>
+    <product>
+        <product_id>P03</product_id>
+        <name>Monitor 24 pulgadas</name>
+        <category>Monitores</category>
+        <unit_cost_usd>85.00</unit_cost_usd>
+    </product>
+    <product>
+        <product_id>P04</product_id>
+        <name>Webcam HD</name>
+        <category>Video</category>
+        <unit_cost_usd>25.00</unit_cost_usd>
+    </product>
+</catalog>
